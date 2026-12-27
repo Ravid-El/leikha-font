@@ -27,11 +27,15 @@ A warm, soft-edged type family in three parts: **Leikha Serif**, **Leikha Sans**
 
 ## Use on a website
 
-Copy `leikha.css` and the `fonts` folder into your project, then:
+### Quick start, no download
+
+Add this line to the `<head>` of your page:
 
 ```html
-<link rel="stylesheet" href="leikha.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ravid-El/leikha-font@main/leikha.css">
 ```
+
+Then use the fonts in your CSS:
 
 ```css
 body { font-family: "Leikha Serif", serif; }
@@ -41,11 +45,19 @@ code { font-family: "Leikha Mono", monospace; }
 
 The generic name at the end (`serif`, `sans-serif`, `monospace`) is a standard CSS fallback. It only shows if Leikha fails to load.
 
-Available weights: `400`, `600`, `700`.
+Available weights: `400`, `600`, `700`. All of them have italics.
+
+### Host the files yourself
+
+Recommended for production sites. Copy `leikha.css`, `LICENSE.txt` and the `fonts` folder into your project, then:
+
+```html
+<link rel="stylesheet" href="leikha.css">
+```
 
 ## Use in an app or on a computer
 
-Use the files in `fonts/ttf`.
+Download this repository with **Code > Download ZIP** and use the files in `fonts/ttf`.
 
 ## License
 
