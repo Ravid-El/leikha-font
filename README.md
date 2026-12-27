@@ -2,7 +2,7 @@
 
 A warm, soft-edged type family in three parts: **Leikha Serif**, **Leikha Sans** and **Leikha Mono**. Made for [leikha.im](https://leikha.im).
 
-<img src="preview/leikha-specimen.png" alt="Leikha Serif, Sans and Mono specimen" width="420">
+![Leikha Serif, Sans and Mono](preview/cover.png)
 
 ## What's included
 
@@ -10,6 +10,20 @@ A warm, soft-edged type family in three parts: **Leikha Serif**, **Leikha Sans**
 - 6 styles each: Regular, SemiBold and Bold, all with italics
 - 336 characters per font, including accented Latin letters, punctuation, currency, maths symbols and arrows
 - `fonts/ttf` for desktop and mobile apps, `fonts/woff2` for the web
+
+## Preview
+
+### Leikha Serif
+
+![Leikha Serif: alphabet, six styles, symbols, accents and sample text](preview/serif.png)
+
+### Leikha Sans
+
+![Leikha Sans: alphabet, six styles, symbols, accents and sample text](preview/sans.png)
+
+### Leikha Mono
+
+![Leikha Mono: alphabet, six styles, symbols, accents and sample text](preview/mono.png)
 
 ## Use on a website
 
