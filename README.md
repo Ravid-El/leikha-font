@@ -1,13 +1,13 @@
 # Leikha
 
-A warm, soft-edged type family in three parts: **Leikha Serif**, **Leikha Sans** and **Leikha Mono**. Made for [leikha.im](https://leikha.im).
+A warm, soft-edged type family in three parts: **Leikha Serif**, **Leikha Sans** and **Leikha Mono**. By [leikha.im](https://leikha.im).
 
 ![Leikha Serif, Sans and Mono](preview/cover.png)
 
 ## What's included
 
 - 3 families: Serif, Sans, Mono
-- 6 styles each: Regular, SemiBold and Bold, all with italics
+- 8 styles each: Regular, Medium, SemiBold and Bold, all with italics
 - 336 characters per font, including accented Latin letters, punctuation, currency, maths symbols and arrows
 - `fonts/ttf` for desktop and mobile apps, `fonts/woff2` for the web
 
@@ -15,15 +15,15 @@ A warm, soft-edged type family in three parts: **Leikha Serif**, **Leikha Sans**
 
 ### Leikha Serif
 
-![Leikha Serif: alphabet, six styles, symbols, accents and sample text](preview/serif.png)
+![Leikha Serif: alphabet, eight styles, symbols, accents and sample text](preview/serif.png)
 
 ### Leikha Sans
 
-![Leikha Sans: alphabet, six styles, symbols, accents and sample text](preview/sans.png)
+![Leikha Sans: alphabet, eight styles, symbols, accents and sample text](preview/sans.png)
 
 ### Leikha Mono
 
-![Leikha Mono: alphabet, six styles, symbols, accents and sample text](preview/mono.png)
+![Leikha Mono: alphabet, eight styles, symbols, accents and sample text](preview/mono.png)
 
 ## Use on a website
 
@@ -45,7 +45,7 @@ code { font-family: "Leikha Mono", monospace; }
 
 The generic name at the end (`serif`, `sans-serif`, `monospace`) is a standard CSS fallback. It only shows if Leikha fails to load.
 
-Available weights: `400`, `600`, `700`. All of them have italics.
+Available weights: `400`, `500`, `600`, `700`. All of them have italics.
 
 ### Host the files yourself
 

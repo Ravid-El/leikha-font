@@ -25,6 +25,22 @@
   font-style: italic;
   font-display: swap;
 }
+/* Leikha Serif Medium | Leikha Font License 1.0 | commercial use requires credit: "Leikha font by leikha.im" */
+@font-face {
+  font-family: "Leikha Serif";
+  src: url("fonts/woff2/LeikhaSerif-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+/* Leikha Serif MediumItalic | Leikha Font License 1.0 | commercial use requires credit: "Leikha font by leikha.im" */
+@font-face {
+  font-family: "Leikha Serif";
+  src: url("fonts/woff2/LeikhaSerif-MediumItalic.woff2") format("woff2");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
 /* Leikha Serif SemiBold | Leikha Font License 1.0 | commercial use requires credit: "Leikha font by leikha.im" */
 @font-face {
   font-family: "Leikha Serif";
@@ -73,6 +89,22 @@
   font-style: italic;
   font-display: swap;
 }
+/* Leikha Sans Medium | Leikha Font License 1.0 | commercial use requires credit: "Leikha font by leikha.im" */
+@font-face {
+  font-family: "Leikha Sans";
+  src: url("fonts/woff2/LeikhaSans-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+/* Leikha Sans MediumItalic | Leikha Font License 1.0 | commercial use requires credit: "Leikha font by leikha.im" */
+@font-face {
+  font-family: "Leikha Sans";
+  src: url("fonts/woff2/LeikhaSans-MediumItalic.woff2") format("woff2");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
 /* Leikha Sans SemiBold | Leikha Font License 1.0 | commercial use requires credit: "Leikha font by leikha.im" */
 @font-face {
   font-family: "Leikha Sans";
@@ -118,6 +150,22 @@
   font-family: "Leikha Mono";
   src: url("fonts/woff2/LeikhaMono-Italic.woff2") format("woff2");
   font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+/* Leikha Mono Medium | Leikha Font License 1.0 | commercial use requires credit: "Leikha font by leikha.im" */
+@font-face {
+  font-family: "Leikha Mono";
+  src: url("fonts/woff2/LeikhaMono-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+/* Leikha Mono MediumItalic | Leikha Font License 1.0 | commercial use requires credit: "Leikha font by leikha.im" */
+@font-face {
+  font-family: "Leikha Mono";
+  src: url("fonts/woff2/LeikhaMono-MediumItalic.woff2") format("woff2");
+  font-weight: 500;
   font-style: italic;
   font-display: swap;
 }
